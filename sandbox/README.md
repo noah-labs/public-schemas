@@ -17,6 +17,8 @@ These schemas describe the data required to complete a payment. Use them with fo
 | BR      | IdentifierPix   | Out       | b9s4g      | [143499c7fa.json](./143499c7fa.json) |
 | BR      | IdentifierQr    | Out       | b9s4g      | [3aba32cc82.json](./3aba32cc82.json) |
 | CH      | BankSepa        | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
+| CO      | BankAch         | Out       | l4p8x      | [9d6d01cafc.json](./9d6d01cafc.json) |
+| CO      | IdentifierAlias | Out       | l4p8x      | [d761918ffa.json](./d761918ffa.json) |
 | CY      | BankSepa        | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | CZ      | BankSepa        | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | DE      | BankSepa        | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
@@ -69,4 +71,4 @@ These schemas describe the data required to complete a payment. Use them with fo
 
 ---
 
-_Generated: 2026-11-30T21:34:34Z_
+_Generated: 2026-12-01T13:53:03Z_
