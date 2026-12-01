@@ -43,7 +43,7 @@ These schemas describe the data required to complete a payment. Use them with fo
 | DO      | BankLocal             | Out       | l4p8x      | [3e8539f7b3.json](./3e8539f7b3.json) |
 | EE      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | EE      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
-| EG      | BankLocal             | Out       | h5j1y      | [220389dd4e.json](./220389dd4e.json) |
+| EG      | BankLocal             | Out       | h5j1y      | [de2df5b6b9.json](./de2df5b6b9.json) |
 | ES      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | ES      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
 | FI      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
@@ -129,15 +129,15 @@ These schemas describe the data required to complete a payment. Use them with fo
 | US      | BankFedwire           | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
 | US      | BankFedwire           | Out       | k7m2x      | [5015b19b24.json](./5015b19b24.json) |
 | US      | BankFedwire           | Out       | t6f2c      | [35301fc628.json](./35301fc628.json) |
-| US      | BankSwift             | In        | k7m2x      | [8c8f8c4d90.json](./8c8f8c4d90.json) |
+| US      | BankSwift             | In        | k7m2x      | [36209ce2d3.json](./36209ce2d3.json) |
 | VA      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | VN      | BankLocal             | Out       | y7n3f      | [492e96244e.json](./492e96244e.json) |
-| XX      | BankSwift             | In        | k7m2x      | [8c8f8c4d90.json](./8c8f8c4d90.json) |
+| XX      | BankSwift             | In        | k7m2x      | [36209ce2d3.json](./36209ce2d3.json) |
 | XX      | BankSwift             | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
-| XX      | BankSwift             | Out       | k7m2x      | [8c8f8c4d90.json](./8c8f8c4d90.json) |
+| XX      | BankSwift             | Out       | k7m2x      | [36209ce2d3.json](./36209ce2d3.json) |
 | XX      | BankSwift             | Out       | t6f2c      | [8bdfa18915.json](./8bdfa18915.json) |
 | ZA      | BankLocal             | Out       | h5j1y      | [0990ea756b.json](./0990ea756b.json) |
 
 ---
 
-_Generated: 2026-12-01T13:52:49Z_
+_Generated: 2026-12-01T13:56:48Z_

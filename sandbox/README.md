@@ -64,11 +64,11 @@ These schemas describe the data required to complete a payment. Use them with fo
 | US      | BankFedwire     | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
 | US      | BankFedwire     | Out       | k7m2x      | [5015b19b24.json](./5015b19b24.json) |
 | US      | BankFedwire     | Out       | t6f2c      | [35301fc628.json](./35301fc628.json) |
-| US      | BankSwift       | In        | k7m2x      | [8c8f8c4d90.json](./8c8f8c4d90.json) |
-| XX      | BankSwift       | In        | k7m2x      | [8c8f8c4d90.json](./8c8f8c4d90.json) |
-| XX      | BankSwift       | Out       | k7m2x      | [8c8f8c4d90.json](./8c8f8c4d90.json) |
+| US      | BankSwift       | In        | k7m2x      | [36209ce2d3.json](./36209ce2d3.json) |
+| XX      | BankSwift       | In        | k7m2x      | [36209ce2d3.json](./36209ce2d3.json) |
+| XX      | BankSwift       | Out       | k7m2x      | [36209ce2d3.json](./36209ce2d3.json) |
 | ZA      | BankLocal       | Out       | h5j1y      | [0990ea756b.json](./0990ea756b.json) |
 
 ---
 
-_Generated: 2026-12-01T13:53:03Z_
+_Generated: 2026-12-01T13:56:51Z_
