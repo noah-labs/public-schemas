@@ -60,6 +60,8 @@ These schemas describe the data required to complete a payment. Use them with fo
 | US      | BankAch         | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
 | US      | BankAch         | Out       | k7m2x      | [d178699afe.json](./d178699afe.json) |
 | US      | BankAch         | Out       | t6f2c      | [39e6d00c5e.json](./39e6d00c5e.json) |
+| US      | BankFedNow      | In        | k7m2x      | [f7b613e196.json](./f7b613e196.json) |
+| US      | BankFedNow      | Out       | k7m2x      | [f7b613e196.json](./f7b613e196.json) |
 | US      | BankFedwire     | In        | k7m2x      | [5015b19b24.json](./5015b19b24.json) |
 | US      | BankFedwire     | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
 | US      | BankFedwire     | Out       | k7m2x      | [5015b19b24.json](./5015b19b24.json) |
@@ -71,4 +73,4 @@ These schemas describe the data required to complete a payment. Use them with fo
 
 ---
 
-_Generated: 2026-12-03T23:03:32Z_
+_Generated: 2026-12-07T10:52:53Z_
