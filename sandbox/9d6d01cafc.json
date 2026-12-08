@@ -281,7 +281,7 @@
   "metadata": {
     "channels": [
       {
-        "id": "c039fa99-aea8-5107-a64f-0017ff15f5d0",
+        "id": "c26be9ae-c292-5051-a75c-35cee2b7c779",
         "country": "CO",
         "direction": "Out",
         "finServiceID": "l4p8x",
@@ -289,6 +289,6 @@
       }
     ],
     "contentHash": "9d6d01cafc0e69ee25bd3f5bbb69a7c5c45d7892bdb7f8a8d083c9a530e913fd",
-    "generatedAt": "2026-12-08T10:40:14Z"
+    "generatedAt": "2026-12-08T21:08:43Z"
   }
 }

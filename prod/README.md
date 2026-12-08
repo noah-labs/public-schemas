@@ -43,7 +43,7 @@ These schemas describe the data required to complete a payment. Use them with fo
 | DO      | BankLocal             | Out       | l4p8x      | [3e8539f7b3.json](./3e8539f7b3.json) |
 | EE      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | EE      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
-| EG      | BankLocal             | Out       | h5j1y      | [7816138f8f.json](./7816138f8f.json) |
+| EG      | BankLocal             | Out       | h5j1y      | [99e1a84870.json](./99e1a84870.json) |
 | ES      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
 | ES      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
 | FI      | BankSepa              | Out       | m1v7p      | [0f783f84d6.json](./0f783f84d6.json) |
@@ -123,7 +123,9 @@ These schemas describe the data required to complete a payment. Use them with fo
 | US      | BankAch               | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
 | US      | BankAch               | Out       | k7m2x      | [d178699afe.json](./d178699afe.json) |
 | US      | BankAch               | Out       | t6f2c      | [39e6d00c5e.json](./39e6d00c5e.json) |
+| US      | BankFedNow            | In        | k7m2x      | [f7b613e196.json](./f7b613e196.json) |
 | US      | BankFedNow            | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
+| US      | BankFedNow            | Out       | k7m2x      | [f7b613e196.json](./f7b613e196.json) |
 | US      | BankFedNow            | Out       | t6f2c      | [fa2fd44105.json](./fa2fd44105.json) |
 | US      | BankFedwire           | In        | k7m2x      | [5015b19b24.json](./5015b19b24.json) |
 | US      | BankFedwire           | In        | t6f2c      | [457194ba66.json](./457194ba66.json) |
@@ -140,4 +142,4 @@ These schemas describe the data required to complete a payment. Use them with fo
 
 ---
 
-_Generated: 2026-12-08T10:40:14Z_
+_Generated: 2026-12-08T21:08:44Z_
