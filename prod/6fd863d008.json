@@ -306,7 +306,7 @@
   "metadata": {
     "channels": [
       {
-        "id": "e7f0382c-fbd8-5551-bbe0-303c944e18ce",
+        "id": "8fe391bd-70ab-5e97-9bbd-1ede25f93ea1",
         "country": "GB",
         "direction": "Out",
         "finServiceID": "y7n3f",
@@ -314,6 +314,6 @@
       }
     ],
     "contentHash": "6fd863d008c635302a5c72c4fab8a8624449c5d04dc4a0b0600a876fae84fe18",
-    "generatedAt": "2026-12-11T11:38:13Z"
+    "generatedAt": "2026-12-11T11:38:30Z"
   }
 }
