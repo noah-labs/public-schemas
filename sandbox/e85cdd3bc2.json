@@ -323,13 +323,6 @@
   "metadata": {
     "channels": [
       {
-        "id": "500797aa-4742-5709-9ef8-3770284d0022",
-        "country": "CZ",
-        "direction": "Out",
-        "finServiceID": "y7n3f",
-        "paymentMethodType": "BankLocal"
-      },
-      {
         "id": "eb457ac8-f08e-5bd2-a0cf-61feef119cd8",
         "country": "HU",
         "direction": "Out",
@@ -345,6 +338,6 @@
       }
     ],
     "contentHash": "e85cdd3bc22b571d2cebd89668375c38a6d34e36ae37760dc3efd7dbb5002e54",
-    "generatedAt": "2026-12-15T13:00:59Z"
+    "generatedAt": "2026-12-16T10:52:30Z"
   }
 }
