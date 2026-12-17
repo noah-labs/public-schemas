@@ -72,4 +72,4 @@ These schemas describe the data required to complete a payment. Use them with fo
 
 ---
 
-_Generated: 2026-12-17T17:06:23Z_
+_Generated: 2026-12-17T20:15:52Z_
