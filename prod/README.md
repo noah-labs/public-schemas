@@ -41,13 +41,14 @@ These schemas describe the data required to complete a payment. Use them with fo
 | DO      | BankLocal             | Out       | l4p8x      | [3e8539f7b3.json](./3e8539f7b3.json) |
 | EE      | BankSepa              | Out       | m1v7p      | [b9379814a4.json](./b9379814a4.json) |
 | EE      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
-| EG      | BankLocal             | Out       | h5j1y      | [3b6e2c0c9a.json](./3b6e2c0c9a.json) |
+| EG      | BankLocal             | Out       | h5j1y      | [bba932ad0b.json](./bba932ad0b.json) |
 | ES      | BankSepa              | Out       | m1v7p      | [b9379814a4.json](./b9379814a4.json) |
 | ES      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
 | FI      | BankSepa              | Out       | m1v7p      | [b9379814a4.json](./b9379814a4.json) |
 | FI      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
 | FR      | BankSepa              | Out       | m1v7p      | [b9379814a4.json](./b9379814a4.json) |
 | FR      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
+| GB      | BankFasterPayments    | Out       | m1v7p      | [2758e4805a.json](./2758e4805a.json) |
 | GB      | BankLocal             | Out       | y7n3f      | [6fd863d008.json](./6fd863d008.json) |
 | GB      | BankSepa              | Out       | m1v7p      | [b9379814a4.json](./b9379814a4.json) |
 | GB      | BankSepa              | Out       | y7n3f      | [2bd0f2dda9.json](./2bd0f2dda9.json) |
@@ -139,4 +140,4 @@ These schemas describe the data required to complete a payment. Use them with fo
 
 ---
 
-_Generated: 2026-12-23T15:06:18Z_
+_Generated: 2026-12-28T13:11:47Z_
