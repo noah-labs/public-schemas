@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "",
+  "description": "",
+  "type": "object",
+  "properties": {
+    "AccountHolderName": {
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "AccountHolderType": {
+                "const": "Individual"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "Name": {
+                "properties": {
+                  "FirstName": {
+                    "errorMessage": "First name must be between 1 and 255 characters",
+                    "maxLength": 255,
+                    "minLength": 1,
+                    "title": "First name",
+                    "type": "string"
+                  },
+                  "LastName": {
+                    "errorMessage": "Last name must be between 1 and 255 characters",
+                    "maxLength": 255,
+                    "minLength": 1,
+                    "title": "Last name",
+                    "type": "string"
+                  }
+                },
+                "required": ["FirstName", "LastName"],
+                "title": "Full name",
+                "type": "object"
+              }
+            },
+            "required": ["Name"]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "AccountHolderType": {
+                "const": "Business"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "Name": {
+                "errorMessage": "Name must be between 1 and 255 characters",
+                "maxLength": 255,
+                "minLength": 1,
+                "title": "Business name",
+                "type": "string"
+              }
+            },
+            "required": ["Name"]
+          }
+        }
+      ],
+      "properties": {
+        "AccountHolderType": {
+          "enum": ["Individual", "Business"],
+          "title": "Account holder type",
+          "type": "string"
+        }
+      },
+      "required": ["AccountHolderType"],
+      "title": "Account holder details",
+      "type": "object"
+    },
+    "BankDetails": {
+      "properties": {
+        "AccountNumber": {
+          "errorMessage": "Account number must be 8 digits",
+          "pattern": "^[0-9  \\-‐‑–—]+$",
+          "title": "Account number",
+          "type": "string"
+        },
+        "SortCode": {
+          "errorMessage": "Sort code must be 6 digits",
+          "pattern": "^[0-9  \\-‐‑–—]+$",
+          "title": "Sort code",
+          "type": "string"
+        }
+      },
+      "required": ["AccountNumber", "SortCode"],
+      "title": "Bank details",
+      "type": "object"
+    },
+    "Reference": {
+      "description": "Payment reference. This reference will appear on the beneficiary's bank statement. Must contain at least 2 different characters (spaces count). '..' and '111' are not allowed.",
+      "errorMessage": "Reference must be between 2 and 18 characters and contain only allowed characters (A-Z, a-z, 0-9, + - / ? . : , ( ) ')",
+      "maxLength": 18,
+      "minLength": 2,
+      "pattern": "^[A-Za-z0-9+-/?.:,()'][A-Za-z0-9+-/?.:,()' ]{0,16}[A-Za-z0-9+-/?.:,()']$",
+      "title": "Reference",
+      "type": "string",
+      "x-validation": {
+        "message": "Reference must contain at least 2 different characters (spaces count).",
+        "minDistinctChars": 2
+      }
+    }
+  },
+  "required": ["AccountHolderName", "BankDetails"],
+  "metadata": {
+    "channels": [
+      {
+        "id": "4b86ed7f-3c08-59df-b391-11a74daf3af8",
+        "country": "GB",
+        "direction": "Out",
+        "finServiceID": "m1v7p",
+        "paymentMethodType": "BankFasterPayments"
+      }
+    ],
+    "contentHash": "2758e4805ab8eea8982dd05c91d19c9b957a2b91c94c2a2000c5175178c9417c",
+    "generatedAt": "2026-12-29T15:04:26Z"
+  }
+}
