@@ -334,16 +334,9 @@
         "direction": "Out",
         "finServiceID": "y7n3f",
         "paymentMethodType": "BankLocal"
-      },
-      {
-        "id": "e95db600-df41-5f9d-950d-bb859ec85d9a",
-        "country": "NO",
-        "direction": "Out",
-        "finServiceID": "y7n3f",
-        "paymentMethodType": "BankLocal"
       }
     ],
     "contentHash": "de10e34571a3adfe3b10648ee0a76cbabfa9e96fd64f67ee7b2cd380379c599c",
-    "generatedAt": "2026-12-29T15:04:26Z"
+    "generatedAt": "2026-12-30T10:11:53Z"
   }
 }
