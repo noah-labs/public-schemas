@@ -1646,14 +1646,14 @@
   "metadata": {
     "channels": [
       {
-        "id": "f41188cc-4b1c-5fac-bc48-43adc5db1d35",
+        "id": "ad567ce9-2620-5b9f-9bb8-9c2a2eb219df",
         "country": "US",
         "direction": "In",
         "finServiceID": "k7m2x",
         "paymentMethodType": "BankFedNow"
       },
       {
-        "id": "92e747ac-f0a8-5c08-8d74-f095ad32b125",
+        "id": "8d9bca16-b593-5f23-bd26-2afa62c028d4",
         "country": "US",
         "direction": "Out",
         "finServiceID": "k7m2x",
@@ -1661,6 +1661,6 @@
       }
     ],
     "contentHash": "920eb7ee5b09c95bb7fc33a5d5f61ff5ec87dedfe3664a2d76b45e2a0e47ff3b",
-    "generatedAt": "2026-12-30T15:27:25Z"
+    "generatedAt": "2026-12-31T12:41:42Z"
   }
 }
